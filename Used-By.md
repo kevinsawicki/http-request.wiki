@@ -1,0 +1,5 @@
+* [GitHub Android app](https://github.com/github/android)
+* [Gaug.es Android app](https://github.com/github/gauges-android)
+* [Play Android app](https://github.com/play/play-android)
+* [ETag Cache extension](https://github.com/kevinsawicki/etag-cache)
+* [Stock Quotes](https://github.com/kevinsawicki/stock-quotes)
