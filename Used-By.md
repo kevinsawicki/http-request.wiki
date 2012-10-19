@@ -3,3 +3,4 @@
 * [Play Android app](https://github.com/play/play-android)
 * [ETag Cache extension](https://github.com/kevinsawicki/etag-cache)
 * [Stock Quotes](https://github.com/kevinsawicki/stock-quotes)
+* [HAL API Wrapper](https://github.com/kevinsawicki/halligan)
