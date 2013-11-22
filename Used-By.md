@@ -6,3 +6,4 @@
 * [HAL API Wrapper](https://github.com/kevinsawicki/halligan)
 * [Android Bootstrap App](https://github.com/donnfelker/android-bootstrap)
 * [restfuse](https://github.com/eclipsesource/restfuse)
+* [TripGo](https://play.google.com/store/apps/details?id=com.buzzhives.android.tripplanner&hl=en)
