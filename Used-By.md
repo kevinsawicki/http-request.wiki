@@ -7,3 +7,6 @@
 * [Android Bootstrap App](https://github.com/donnfelker/android-bootstrap)
 * [restfuse](https://github.com/eclipsesource/restfuse)
 * [TripGo](https://play.google.com/store/apps/details?id=com.buzzhives.android.tripplanner&hl=en)
+* [MyFitnessPal](https://play.google.com/store/apps/details?id=com.myfitnesspal.android&hl=en)
+* [Travel WODs](https://play.google.com/store/apps/details?id=com.agilevent.crossfittravel&hl=en)
+* [Fitness Rewards by Plus3](https://play.google.com/store/apps/details?id=com.plus3network.fitnessplus3&hl=en)
