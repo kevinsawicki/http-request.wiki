@@ -10,3 +10,4 @@
 * [MyFitnessPal](https://play.google.com/store/apps/details?id=com.myfitnesspal.android&hl=en)
 * [Travel WODs](https://play.google.com/store/apps/details?id=com.agilevent.crossfittravel&hl=en)
 * [Fitness Rewards by Plus3](https://play.google.com/store/apps/details?id=com.plus3network.fitnessplus3&hl=en)
+* [Wikipedia Android app](https://play.google.com/store/apps/details?id=org.wikipedia)
